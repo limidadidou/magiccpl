@@ -1,0 +1,3 @@
+LIBRARY MeuPainel
+EXPORTS
+    CPlApplet
